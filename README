@@ -1,0 +1,7 @@
+Client–Server Networking Project
+
+Extended TFTP client/server over TCP.
+Server: Thread-Per-Client (TPC).
+Client: two-thread model (keyboard + listener).
+
+Tech: Java, C++, TCP, Reactor/TPC patterns.
